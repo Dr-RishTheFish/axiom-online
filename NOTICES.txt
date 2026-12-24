@@ -1,0 +1,27 @@
+AXIOM   /   THE EXTRA PASSENGER
+Draft One • Web edition
+
+The game, original models, recordings and artwork are provided for personal
+play. No license is granted to extract and redistribute the original assets.
+The separate licenses below govern third-party components.
+
+Three.js                              THREE-LICENSE.txt
+IBM Plex Mono and Sans Condensed       ui/*-LICENSE.txt
+CPython for WASI                      bench/python-license.txt
+VMware WebAssembly Language Runtimes  bench/vmware-license.txt
+                                       bench/VMWARE-NOTICE.txt
+Browser WASI shim                     bench/WASI-LICENSE.txt
+
+The included CPython image is compressed for transport. Its WebAssembly
+linear memory maximum has been limited to 128 MiB for this version.
+The browser game uses its own WebGL renderer. No Unreal binaries are included.
+
+Play with people you trust. Anyone with the code can request a free seat.
+Use a nickname. Callsigns, poses, short chat messages and game progress are
+sent to the room server over HTTPS. Inactive room codes expire after 30
+minutes. Expired records are pruned when new rooms are created. A short-lived
+hash of the requesting network address limits room creation and code checks.
+Your browser keeps preferences, checkpoints and a per-tab rejoin key.
+Python source stays in the browser. Only proposed puzzle values are submitted.
+The game does not request microphone access. Contains jump scares, flashes
+and sudden sounds. For comfort settings open Settings on the title screen.
